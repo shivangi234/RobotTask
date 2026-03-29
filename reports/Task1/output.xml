@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.7 on darwin)" generated="2026-03-29T23:51:49.223534" rpa="false" schemaversion="5">
+<suite id="s1" name="Task1" source="/Users/shivangisahu/PycharmProjects/PythonProject/Task_Robot_suma/Task1.robot">
+<test id="s1-t1" name="InputBoxTestCase" line="4">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:51:49.274423" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>https://www.amazon.in/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-29T23:51:49.274331" elapsed="4.105681"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-29T23:51:53.380357" elapsed="17.073672"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:twotabsearchtextbox</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-29T23:52:10.454216" elapsed="0.008033"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:10.462508" level="INFO">Typing text 'iphone' into text field 'id:twotabsearchtextbox'.</msg>
+<arg>id:twotabsearchtextbox</arg>
+<arg>iphone</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:10.462382" elapsed="0.070738"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-29T23:52:12.535270" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-29T23:52:10.533248" elapsed="2.002358"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:12.562397" level="INFO">${elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="5149d4334efc2252617c23e561e0e3e2", element="f.DB3857DCD987A9773FF2AE74BF11E0B7.d.05C6F0F2E81EED7AA487043345207291.e.215")&gt;, &lt;selenium.webdri...</msg>
+<var>${elements}</var>
+<arg>xpath://div[@role='button']</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:12.536207" elapsed="0.026258"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:12.572480" level="INFO">${text} = iphone 17 pro</msg>
+<var>${text}</var>
+<arg>${el}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:12.563279" elapsed="0.009234"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-03-29T23:52:12.572870" level="INFO">iphone 17 pro</msg>
+<arg>${text}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-03-29T23:52:12.572644" elapsed="0.000257"/>
+</kw>
+<if>
+<branch type="IF" condition="'iphone 17' in '${text}'">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:12.573262" level="INFO">Clicking element '&lt;selenium.webdriver.remote.webelement.WebElement (session="5149d4334efc2252617c23e561e0e3e2", element="f.DB3857DCD987A9773FF2AE74BF11E0B7.d.05C6F0F2E81EED7AA487043345207291.e.215")&gt;'.</msg>
+<arg>${el}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:12.573139" elapsed="6.071176"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<msg time="2026-03-29T23:52:18.644574" level="INFO">Exiting for loop altogether.</msg>
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="PASS" start="2026-03-29T23:52:18.644432" elapsed="0.000196"/>
+</kw>
+<status status="PASS" start="2026-03-29T23:52:12.572973" elapsed="6.071680"/>
+</branch>
+<status status="PASS" start="2026-03-29T23:52:12.572952" elapsed="6.071729"/>
+</if>
+<var name="${el}">&lt;selenium.webdriver.remote.webelement.WebElement (session="5149d4334efc2252617c23e561e0e3e2", element="f.DB3857DCD987A9773FF2AE74BF11E0B7.d.05C6F0F2E81EED7AA487043345207291.e.215")&gt;</var>
+<status status="PASS" start="2026-03-29T23:52:12.563126" elapsed="6.081573"/>
+</iter>
+<var>${el}</var>
+<value>@{elements}</value>
+<status status="PASS" start="2026-03-29T23:52:12.562686" elapsed="6.082039"/>
+</for>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-29T23:52:20.645836" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-29T23:52:18.644818" elapsed="2.001360"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:a-autoid-1</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-29T23:52:20.646757" elapsed="0.022752"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:20.670070" level="INFO">Clicking element 'id:a-autoid-1'.</msg>
+<arg>id:a-autoid-1</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:20.669822" elapsed="0.054641"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-29T23:52:22.725107" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-29T23:52:20.724598" elapsed="2.000834"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:nav-cart-count</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-29T23:52:22.726080" elapsed="0.021647"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-29T23:52:22.748326" level="INFO">Clicking element 'id:nav-cart-count'.</msg>
+<arg>id:nav-cart-count</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-29T23:52:22.748059" elapsed="12.179603"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-29T23:52:36.928675" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-29T23:52:34.927814" elapsed="2.001183"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-29T23:52:36.929537" elapsed="0.106663"/>
+</kw>
+<status status="PASS" start="2026-03-29T23:51:49.273987" elapsed="47.762398"/>
+</test>
+<status status="PASS" start="2026-03-29T23:51:49.224203" elapsed="47.812411"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task1" id="s1" pass="1" fail="0" skip="0">Task1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
